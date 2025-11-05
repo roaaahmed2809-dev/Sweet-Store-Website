@@ -1,0 +1,158 @@
+:root{
+    --red:#DD304A;
+    --card:#EB334C;
+    --pfoot:#DD304A;
+    --sugarColor: #FEF2D4;
+    --container-parent:#FFF1D4;
+    --nav:#D7CBB1;
+     --select:#D7CBB1;
+     --big_choice:#D9233A;
+     --special: #F1AD0C;
+     --save: #09BC9F;
+     --color_of_p:#FEF2D4;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+.sweet{
+  color: #303030;
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 2000;
+  font-size: xx-large;
+  margin: 0;
+
+}
+
+.store_color{
+    color: #CCCAB8;
+}
+.list_item{
+border: none;
+background: none;
+text-decoration: none;
+padding-top: 0;
+
+}
+.ancor{
+text-decoration: none;
+color: black;
+font-weight: 400;
+}
+.container_section_sweet{
+    background-color: #FFFFFF;
+}
+.Choclate_color{
+    color:#E0DED4 ;
+}
+
+.font_p{
+    font-family: "Lobster Two", sans-serif;
+}
+
+.container_first_tow_img{
+    background-color: #EB334B;flex-direction: column;padding: 0;margin: 0;
+}
+.img_border{
+    border-radius:50%; width: 200px; height: 200px;object-fit: cover;
+}
+.ancor_click{
+    display: block; text-decoration: none; color:#F1AD0C;
+}
+.margin_padding{
+    margin: 0;
+    padding: 0;
+    color: white;
+
+}
+.Special{
+    font-size: larger;
+    font-family: "Lobster Two", sans-serif;
+
+}
+.perfect{
+    font-size: 10px;
+    font-family: "Lobster Two", sans-serif;    
+}
+.v{
+    background-image: url('./image/pro.jpg');
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    
+}
+
+
+.latest_cook{
+
+    font-size: xx-large;
+    font-family: "Lobster Two", sans-serif;
+
+}
+/* 
+
+@media (max-width: 768px) {
+    .amr {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 568px) {
+    .col-md-3  {
+      width: 2000px;
+      justify-content: none;
+      background-color: #F1AD0C;
+      color: aquamarine;
+      
+    }
+  } */
+.p_foot{
+font-size: xx-large;
+font-family: "Lobster Two", sans-serif;
+}
+
+/* changing colors  */
+
+.parent_container{
+    background-color: var(--container-parent);
+}
+.nav_{
+background-color: var(--nav);
+}
+/* back ground of first section  according to what write in p */
+.select_back{
+    background-color: var(--select);
+}
+
+.big_choice{
+    background-color: var(--big_choice);
+
+}
+.spicial{
+ background-color:var(--special);
+}
+.save{
+    background-color:var(--save);
+}
+
+/* you can edit in all p color  using class font_p_all */
+.font_p_all{
+    color:""
+}
+
+
+/* var of footer  */
+.ancor_footer,.usfellinks,.contact,.information_p{
+    color: var(--red);
+}
+
+.titlt{
+ background-color: var(--card);
+}
+
+.p_foot{
+    color: var(--pfoot);
+    background-color: var(--sugarColor) ;
+}
